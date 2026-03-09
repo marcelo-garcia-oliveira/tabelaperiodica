@@ -1,0 +1,77 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+table {
+    width: 95%;
+    height: 90vh;
+    margin: auto;
+}
+
+h2 {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.titulo {
+    text-decoration: underline;
+}
+
+td {
+    width: 4%;
+    height: 4vh;
+}
+
+div {
+    text-align: left;
+}
+
+.border {
+    border-style: solid;
+    text-align: center;
+}
+
+.naometais {
+    background-color: aquamarine;
+}
+
+.gasesnobres {
+    background-color: cornflowerblue;
+}
+
+.alcalinos {
+    background-color: coral;
+}
+
+.alcalinoterrosos {
+    background-color: khaki;
+}
+
+.semimetais {
+    background-color: lightskyblue;
+}
+
+.halogenios {
+    background-color: azure;
+}
+
+.outrosmetais {
+    background-color: silver;
+}
+
+.metaistransicao {
+    background-color: salmon;
+}
+
+.lantanideos {
+    background-color: plum;
+}
+
+.actinidios {
+    background-color: palegoldenrod;
+}
+
+#legenda {
+    height: 4vh;
+
+}
